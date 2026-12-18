@@ -1,0 +1,87 @@
+h1 {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+}
+
+.dice-container {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+}
+
+.die {
+  width: 175px;
+  height: 190px;
+  background-color: #6558c8;
+  color: white;
+  border-radius: 25px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.die svg {
+  width: 75%;
+  height: 75%;
+}
+
+button {
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 22px 85px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #333;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Dice shaking animation */
+
+.shake {
+  animation: shake 0.65s ease-in-out;
+}
+
+@keyframes shake {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  20% {
+    transform: rotate(-15deg) translateX(-10px);
+  }
+
+  40% {
+    transform: rotate(15deg) translateX(10px);
+  }
+
+  60% {
+    transform: rotate(-15deg) translateX(-10px);
+  }
+
+  80% {
+    transform: rotate(15deg) translateX(10px);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}
